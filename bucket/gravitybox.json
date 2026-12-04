@@ -1,23 +1,28 @@
 {
-    "version": "1.3.0",
-    "description": "Zero-patch desktop companion for Google Antigravity 2.0 with in-IDE telemetry HUD, local quota ledger, and SQLite cost analytics.",
+    "version": "1.3.1",
+    "description": "Lightweight, non-invasive companion toolbox for Google Antigravity",
     "homepage": "https://github.com/Enzoo404/gravitybox",
     "license": "MIT",
+    "notes": [
+        "Requires Windows 10/11 x64, system WebView2 runtime, and official stable Google Antigravity.",
+        "Persistent user data is stored in %APPDATA%\\GravityBox and preserved across upgrades."
+    ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Enzoo404/gravitybox/releases/download/v1.3.0/GravityBox-1.3.0-win-x64.zip",
-            "hash": "70d7457937812f1fc3d113348d3bf2d4dbb5bc76c3cbfa619d35e70ae550f2c7"
+            "url": "https://github.com/Enzoo404/gravitybox/releases/download/v1.3.1/GravityBox-1.3.1-win-x64.zip",
+            "hash": "c78531258606cd01361af0cb83ae4ff73a21ac4a4a56196d13b31dd57fc07271"
         }
     },
     "extract_dir": "GravityBox",
-    "bin": "GravityBox.exe",
     "shortcuts": [
         [
             "GravityBox.exe",
             "GravityBox"
         ]
     ],
-    "checkver": "github",
+    "checkver": {
+        "github": "https://github.com/Enzoo404/gravitybox"
+    },
     "autoupdate": {
         "architecture": {
             "64bit": {
