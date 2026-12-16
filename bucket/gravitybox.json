@@ -1,5 +1,5 @@
 {
-    "version": "1.4.1",
+    "version": "1.4.2",
     "description": "Lightweight, non-invasive companion toolbox for Google Antigravity",
     "homepage": "https://github.com/Enzoo404/gravitybox",
     "license": "MIT",
@@ -9,8 +9,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Enzoo404/gravitybox/releases/download/v1.4.1/GravityBox-1.4.1-win-x64.zip",
-            "hash": "4834eb8652b3b9b2de414daa0a2d4ec2eb941de129ba94294b3dcd339b244442"
+            "url": "https://github.com/Enzoo404/gravitybox/releases/download/v1.4.2/GravityBox-1.4.2-win-x64.zip",
+            "hash": "74eb4883ab1878d745760c1162e9024740859686e9c75672d2f4617fa2b9b1c3"
         }
     },
     "extract_dir": "GravityBox",
